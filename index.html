@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Consultório Dra. Ivonete — Odontologia</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="nav">
+      <div class="container nav-inner">
+        <h1 class="logo">Dra. Ivonete</h1>
+        <nav>
+          <a href="#servicos">Serviços</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#contato">Contato</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <h2>Seu sorriso mais saudável e confiante</h2>
+            <p>Atendimento humanizado e especializado em odontologia preventiva, estética e reabilitação oral.</p>
+            <div class="hero-cta">
+              <a class="btn primary" href="tel:+5511978227576">Agende sua consulta</a>
+              <a class="btn outline" href="#contato">Fale conosco</a>
+            </div>
+            <ul class="info-list">
+              <li>Atendimento para todas as idades</li>
+              <li>Ambiente acolhedor e seguro</li>
+            </ul>
+          </div>
+          <div class="hero-card">
+            <div class="doc-photo">
+              <img src="images/draivonete.jpg" alt="Dra. Ivonete">
+            </div>
+            <h3>Dra. Ivonete</h3>
+            <p class="role">Cirurgiã-dentista</p>
+            <p class="clinic">Consultório OdontoVida</p>
+            <a class="btn contact-small" href="mailto:draivonetem@gmail.com">Enviar e-mail</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="depoimentos" class="container testimonials">
+        <h2>Depoimentos</h2>
+        <p class="muted-note">Depoimentos fictícios para demonstração</p>
+        <div class="testimonials-grid">
+          <article class="testimonial">
+            <p class="quote">"Excelente atendimento. A Dra. Ivonete foi muito atenciosa e explicou todo o procedimento. Recomendo a família inteira."</p>
+            <div class="meta">
+              <strong>Mariana S.</strong>
+              <div class="stars">★★★★★</div>
+            </div>
+          </article>
+          <article class="testimonial">
+            <p class="quote">"Ambiente limpo e acolhedor. Saí muito satisfeita com o resultado do clareamento."</p>
+            <div class="meta">
+              <strong>Roberto M.</strong>
+              <div class="stars">★★★★★</div>
+            </div>
+          </article>
+          <article class="testimonial">
+            <p class="quote">"Profissional competente e muita empatia com crianças. Meu filho adorou a primeira consulta."</p>
+            <div class="meta">
+              <strong>Ana P.</strong>
+              <div class="stars">★★★★☆</div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="servicos" class="container services">
+        <h2>Serviços</h2>
+        <div class="grid">
+          <article>
+            <h3>Limpeza e Prevenção</h3>
+            <p>Profilaxia, orientação e acompanhamento para manter seu sorriso saudável.</p>
+          </article>
+          <article>
+            <h3>Estética</h3>
+            <p>Clareamento, facetas e restaurações estéticas para devolver a confiança no sorriso.</p>
+          </article>
+          <article>
+            <h3>Reabilitação</h3>
+            <p>Próteses, implantes e tratamentos restauradores personalizados.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="sobre" class="container about">
+        <h2>Sobre a Dra. Ivonete</h2>
+        <p>A Dra. Ivonete é formada em Odontologia com especialização em odontopediatria e estética. Trabalha com foco na experiência do paciente e tratamentos baseados em evidências.</p>
+      </section>
+
+      <section id="contato" class="container contact">
+        <h2>Contato</h2>
+        <div class="contact-card-full contact-card">
+          <div class="contact-intro">
+            <p>Preencha o formulário abaixo para solicitar contato. Também é possível agendar pelo WhatsApp utilizando o botão no canto inferior direito.</p>
+          </div>
+          <form class="contact-form" action="mailto:draivonetem@gmail.com" method="get" enctype="text/plain">
+            <label>Seu nome<input type="text" name="Nome" required></label>
+            <label>Telefone ou e-mail<input type="text" name="Contato" required></label>
+            <label>Mensagem<textarea name="Mensagem" rows="6"></textarea></label>
+            <div class="form-actions">
+              <button class="btn primary" type="submit">Enviar mensagem</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="map-section container">
+        <h2>Localização</h2>
+        <div class="map-embed">
+          <iframe src="https://www.google.com/maps?q=Av.+Prestes+Maia,+849+Osasco&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" aria-label="Mapa do consultório"></iframe>
+        </div>
+      </section>
+      
+      <a class="whatsapp-float" href="https://wa.me/5511978227576?text=Ol%C3%A1%20Dra.%20Ivonete,%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" aria-label="Abrir WhatsApp">
+        <img src="images/whatsapp.svg" alt="WhatsApp" />
+      </a>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner footer-grid">
+        <div class="footer-col">
+          <h3 class="logo">Dra. Ivonete</h3>
+          <p>Atendimento humanizado em odontologia estética e preventiva. Localizado em Osasco - SP.</p>
+          <p><a href="mailto:draivonetem@gmail.com">draivonetem@gmail.com</a> • <a href="tel:+5511978227576">+55 11 97822-7576</a></p>
+        </div>
+        <div class="footer-col">
+          <h4>Horário</h4>
+          <p>Seg - Qui: 09:00–12:00 • 13:30–18:00<br>Sexta: 09:00–13:00 • Sábado e Domingo: Fechado</p>
+          <h4>Endereço</h4>
+          <p>Av. Prestes Maia, 849 - Jardim D'abril, Osasco - SP</p>
+        </div>
+        <div class="footer-col">
+          <h4>Links úteis</h4>
+          <ul class="footer-links">
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+          <a class="btn primary" href="tel:+5511978227576">Agende por telefone</a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <div class="small">© <span id="year-2"></span> Consultório Dra. Ivonete — Todos os direitos reservados</div>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
